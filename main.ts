@@ -14,7 +14,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 //   grounds without turning earthy, and the fruity top is lightest
 //   because it flashes off first.
 const recipe = `Sweet Iris — an original blend inspired by La Vie Est Belle, from its public notes only.
-Makes 30.0 g. With a 0.1 g scale, weigh fragrance oils into a clean glass bottle:
+Makes 30.0 g. On a 0.1 g scale, weigh fragrance oils into a clean glass bottle:
 Top: blackcurrant 0.6 g, pear 0.9 g
 Heart: iris 1.2 g, jasmine 1.2 g, orange blossom 0.9 g
 Base: praline 1.5 g, vanilla 1.8 g, patchouli 0.6 g, tonka bean 0.9 g
